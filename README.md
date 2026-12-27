@@ -1,8 +1,8 @@
-# iconX
+# Mosaic
 
 A pixel-art icon pack: every app icon redrawn as two-color pixel tiles.
 
-**[Website](https://iconx.itsash.in)** · **[Download APK](https://github.com/its-ash/iconx/releases/latest/download/iconx.apk)** · Get it in **[Ash Store](https://store.itsash.in)**
+**[Website](https://mosaic.itsash.in)** · **[Download APK](https://github.com/its-ash/mosaic/releases/latest/download/mosaic.apk)** · Get it in **[Ash Store](https://store.itsash.in)**
 
 ## Features
 
@@ -14,18 +14,18 @@ A pixel-art icon pack: every app icon redrawn as two-color pixel tiles.
   Hyperion, KISS and others. One-tap apply where the launcher supports it.
 - **Apps without an icon** get a dark pixel tile behind their normal icon, so the home screen
   still matches.
-- **Your apps**: see which of your apps iconX covers, and share an icon request for the rest.
+- **Your apps**: see which of your apps Mosaic covers, and share an icon request for the rest.
 - **Gallery** with search and a large preview of every icon.
 - **Private**: no account, no ads, no tracking. The only network call is the update check in Settings.
 
 ## Install
 
-- **Ash Store**: install [Ash Store](https://store.itsash.in) once, then install and update iconX from it.
-- **APK**: download the [latest APK](https://github.com/its-ash/iconx/releases/latest/download/iconx.apk) on your phone and open it. Allow your browser to install unknown apps if Android asks.
+- **Ash Store**: install [Ash Store](https://store.itsash.in) once, then install and update Mosaic from it.
+- **APK**: download the [latest APK](https://github.com/its-ash/mosaic/releases/latest/download/mosaic.apk) on your phone and open it. Allow your browser to install unknown apps if Android asks.
 
 Requires Android 8.0 (API 26) or later and a launcher that supports icon packs. Most built-in home
 screens (Motorola, Samsung, Pixel) do not load icon packs; install Lawnchair or Nova, set it as
-your home app, then pick iconX in its icon settings.
+your home app, then pick Mosaic in its icon settings.
 
 ## Develop
 
@@ -58,13 +58,13 @@ app = com.google.android.keep/.activities.BrowseActivity
 
 Find an app's launcher component with
 `adb shell cmd package query-activities --brief -a android.intent.action.MAIN -c android.intent.category.LAUNCHER`,
-or in iconX's **Your apps** tab. The build turns the files into the PNGs and `appfilter.xml`.
+or in Mosaic's **Your apps** tab. The build turns the files into the PNGs and `appfilter.xml`.
 
 ## Release
 
 `make deploy` follows the Ash Store kit (`store.mk`, `store.json`): it bumps the
 version in `pubspec.yaml`, builds, commits, tags `vX.Y.Z`, pushes, and publishes
-a GitHub release with `iconx.apk`. Ash Store and the website pick up the new
+a GitHub release with `mosaic.apk`. Ash Store and the website pick up the new
 version from that release.
 
 ## Project layout

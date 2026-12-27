@@ -36,7 +36,7 @@ class _HomeScreenState extends State<HomeScreen> {
         // Lazy page: the tabs return slivers, so only the icons and rows on screen are built.
         return UiScaffold.slivers(
           appBar: UiAppBar(
-            title: 'iconX',
+            title: 'Mosaic',
             actions: [UiIconButton(Icons.settings_rounded, tooltip: 'Settings', onPressed: _openSettings)],
           ),
           gap: UiSpace.lg,
