@@ -14,7 +14,7 @@ class SettingsScreen extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           UiAppearanceSection(),
-          UiUpdateSection(storeId: 'mosaic'),
+          UiUpdateSection(storeId: 'icon-pack'),
         ],
       ),
     );

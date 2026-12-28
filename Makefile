@@ -1,4 +1,4 @@
-STORE_ID := mosaic
+STORE_ID := icon-pack
 
 .PHONY: run build clean test perf icon preview check
 
@@ -41,10 +41,10 @@ clean:
 	rm -rf dist
 
 # deploy, release, bump, store-check, store-meta, version
-EXTRA_ASSETS := dist/iconx.apk
+EXTRA_ASSETS := dist/iconx.apk dist/mosaic.apk
 RELEASE_DEPS := legacy-asset
 
 legacy-asset:
-	@mkdir -p dist && cp "$(APK)" dist/iconx.apk
+	@mkdir -p dist && cp "$(APK)" dist/iconx.apk && cp "$(APK)" dist/mosaic.apk
 
 include store.mk

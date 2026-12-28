@@ -1,4 +1,4 @@
-# Mosaic (package: Mosaic / com.itsash.Mosaic)
+# Icon Pack (package: Icon Pack / com.itsash.Icon Pack)
 
 Pixel-art icon pack for Android launchers. Every icon is a two-color tile: a 16x16 motif on a 20x20
 tile with pixel-rounded corners (3 cells cut per corner). The Flutter app is a gallery, a coverage
@@ -35,13 +35,13 @@ Get components from a phone:
   (`org.adw.launcher.THEMES`, `com.novalauncher.THEME`, `com.teslacoilsw.launcher.THEME`, ...). No
   `ACTION_PICK_ICON` (the app does not return picked icons). `<queries>` for MAIN/LAUNCHER, HOME and the
   launcher packages.
-- `MainActivity.kt`: channel `com.itsash.Mosaic/launcher`: `apps()` -> `[{label, component}]`,
+- `MainActivity.kt`: channel `com.itsash.Icon Pack/launcher`: `apps()` -> `[{label, component}]`,
   `launchers()` -> `[{id, name, installed, isDefault}]`, `apply({id})` -> `applied|opened|failed`
   (Nova and Smart Launcher have apply intents; others are opened), `share({text})`. `Launchers.known`
   lists supported launchers; add a `<package>` query for each.
 - `lib/icons/coverage.dart`: themed / package-only / missing apps (pure, tested).
 - `lib/screens/`: home (Icons, Your apps, Apply tabs), settings (appearance, then
-  `UiUpdateSection(storeId: 'Mosaic')`, then `UiDeveloperSection()`).
+  `UiUpdateSection(storeId: 'Icon Pack')`, then `UiDeveloperSection()`).
 
 ## Commands
 
@@ -62,9 +62,9 @@ Get components from a phone:
 
 ## Release (Ash Store)
 
-- `store.json` (id `Mosaic`, repo its-ash/mosaic), `store.mk`, `index.html` + `CNAME`
-  (`mosaic.itsash.in`). See `../ash-store/store-kit/STORE.md`.
+- `store.json` (id `Icon Pack`, repo its-ash/icon-pack), `store.mk`, `index.html` + `CNAME`
+  (`icon-pack.itsash.in`). See `../ash-store/store-kit/STORE.md`.
 - `make deploy` = bump version → build → commit, tag `vX.Y.Z`, push → GitHub release with
-  `mosaic.apk` → topics, homepage, Pages. Never create releases, tags or asset names by hand.
+  `icon-pack.apk` → topics, homepage, Pages. Never create releases, tags or asset names by hand.
 - Do not edit `store.mk` here. Edit `../ash-store/store-kit/store.mk`, then run `make store-sync`
   at the workspace root.

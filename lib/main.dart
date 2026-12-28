@@ -16,7 +16,7 @@ class IconXApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return UiApp(
-      title: 'Mosaic',
+      title: 'Icon Pack',
       home: HomeScreen(platform: platform),
     );
   }
